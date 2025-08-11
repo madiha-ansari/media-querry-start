@@ -1,0 +1,70 @@
+/* Default styles (jab koi media query match na ho) */
+h1 {
+  background: white;
+  font-size: 18px;
+}
+
+
+/* Mobile screens */
+@media (max-width: 576px) {
+/* Mobile screens */
+@media (max-width: 576px) {
+  h1 { 
+    background: rgb(139, 110, 185);
+    font-size: 14px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+  h1 { 
+    background: rgb(17, 172, 17);
+    font-size: 16px;
+  }
+}
+
+/* Laptops */
+@media (max-width: 992px) {
+  h1 { 
+    background: rgb(29, 22, 136);
+    font-size: 18px;
+  }
+}
+
+/* Large Desktops */
+@media (min-width: 1200px) {
+  h1 { 
+    background: rgb(17, 16, 16);
+    font-size: 20px;
+  }
+}
+
+}
+
+
+
+
+
+/* Tablets */
+@media (max-width: 768px) {
+  h1 { 
+    background: rgb(17, 172, 17);
+    font-size: 16px;
+  }
+}
+
+/* Laptops */
+@media (max-width: 992px) {
+  h1 { 
+    background: rgb(29, 22, 136);
+    font-size: 18px;
+  }
+}
+
+/* Large Desktops */
+@media (min-width: 1200px) {
+  h1 { 
+    background: rgb(17, 16, 16);
+    font-size: 20px;
+  }
+}

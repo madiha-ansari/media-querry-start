@@ -1,0 +1,70 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.8rem 1rem;
+  background: #222;
+  color: #fff;
+}
+
+
+/* Brand */
+.brand { font-weight: 700; }
+
+
+/* Menu - desktop (horizontal) */
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+.menu a {
+  color: #fff;
+  text-decoration: none;
+  padding: 0.4rem 0.6rem;
+}
+
+
+/* Hamburger hidden by default (desktop) */
+.hamburger {
+  display: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+/* basic syntx of media querry */
+@media (max-width: 768px) {
+ body {
+    background-color: lightblue;
+  }
+}
+
+
+/* ----- Media Query for small screens ----- */
+@media (max-width: 768px) {
+  /* hide desktop menu and show hamburger */
+  .menu {
+    display: none;            /* by default hidden on small */
+    flex-direction: column;   /* when shown, stack vertically */
+    width: 100%;
+    background: #333;
+  }
+  .hamburger {
+    display: block;
+  }
+
+  /* When checkbox is checked, show the menu */
+  #menu-toggle:checked + .hamburger + .menu {
+    display: flex;
+  }
+
+  /* make brand and hamburger sit at ends */
+  .nav { align-items: center; }
+  .menu a { padding: 1rem; border-top: 1px solid rgba(255,255,255,0.05); }
+}
+
+/* Optional: hide checkbox visually */
+#menu-toggle { display: none; }
